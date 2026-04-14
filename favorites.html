@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Favorites</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+ background:#0b1a2b;
+ color:white;
+ font-family:Roboto;
+ margin:0;
+ text-align:center;
+}
+
+.container{
+ width:70%;
+ margin:40px auto;
+ background:#111;
+ padding:25px;
+ border-radius:12px;
+ border:2px solid #0d2a4a;
+}
+
+h1{
+ font-family:Orbitron;
+}
+
+/* SAME CARD STYLE AS CONTACT PAGE */
+.card{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ background:#151515;
+ border:2px solid #0d2a4a;
+ border-left:4px solid red;
+ border-radius:12px;
+ padding:20px;
+ margin:20px auto;
+ max-width:850px;
+ gap:20px;
+}
+
+.card.reverse{
+ flex-direction:row-reverse;
+}
+
+.card img{
+ width:120px;
+ height:120px;
+ object-fit:contain;
+ border-radius:10px;
+ border:2px solid #0d2a4a;
+ background:#0b1a2b;
+ padding:10px;
+}
+
+.text{
+ text-align:left;
+ flex:1;
+}
+
+.text h2{
+ font-family:Orbitron;
+ margin:0 0 8px 0;
+}
+
+.text p{
+ color:#ccc;
+ font-size:16px;
+ line-height:1.6;
+ margin:5px 0;
+}
+
+a.link{
+ color:#4da6ff;
+ text-decoration:none;
+ font-weight:bold;
+}
+
+a.link:hover{
+ color:red;
+}
+
+.back{
+ display:inline-block;
+ margin-top:20px;
+ padding:10px 15px;
+ border:2px solid red;
+ border-radius:8px;
+ color:white;
+ font-family:Orbitron;
+ text-decoration:none;
+}
+
+.back:hover{
+ background:red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Favorite Websites</h1>
+
+<!-- BADMINTON -->
+<div class="card">
+<img src="badmintonicon.jpg">
+<div class="text">
+<h2>Badminton Resources</h2>
+<p>
+A site I use to understand badminton techniques and improve my gameplay knowledge.
+</p>
+<p>
+<a class="link" href="https://bwfbadminton.com/" target="_blank">
+Visit BWFBadminton
+</a>
+</p>
+</div>
+</div>
+
+<!-- W3SCHOOLS -->
+<div class="card reverse">
+<img src="w3.jpg">
+<div class="text">
+<h2>W3Schools</h2>
+<p>
+My main reference for learning web development, HTML, CSS, and programming basics.
+</p>
+<p>
+<a class="link" href="https://www.w3schools.com/" target="_blank">
+Visit W3Schools
+</a>
+</p>
+</div>
+</div>
+
+<!-- AIM TRAINER -->
+<div class="card">
+<img src="aim.jpg">
+<div class="text">
+<h2>3D Aim Trainer</h2>
+<p>
+Used to improve my aim, reaction speed, and gaming accuracy for FPS games.
+</p>
+<p>
+<a class="link" href="https://www.3daimtrainer.com/" target="_blank">
+Visit Aim Trainer
+</a>
+</p>
+</div>
+</div>
+
+<!-- GITHUB -->
+<div class="card reverse">
+<img src="git.jpg">
+<div class="text">
+<h2>GitHub</h2>
+<p>
+Where I upload projects, practice coding, and track my progress as a developer.
+</p>
+<p>
+<a class="link" href="https://github.com" target="_blank">
+Visit GitHub
+</a>
+</p>
+</div>
+</div>
+
+<a class="back" href="index.html">Back</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+ background:#0b1a2b;
+ color:white;
+ font-family:Roboto;
+ margin:0;
+ text-align:center;
+}
+
+.container{
+ width:70%;
+ margin:40px auto;
+ background:#111;
+ padding:25px;
+ border-radius:12px;
+ border:2px solid #0d2a4a;
+}
+
+h1{
+ font-family:Orbitron;
+}
+
+.contact-card{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ background:#151515;
+ border:2px solid #0d2a4a;
+ border-left:4px solid red;
+ border-radius:12px;
+ padding:20px;
+ margin:20px auto;
+ max-width:800px;
+ gap:20px;
+}
+
+.contact-card.reverse{
+ flex-direction:row-reverse;
+}
+
+.contact-card img{
+ width:120px;
+ height:120px;
+ object-fit:contain;
+ border-radius:10px;
+ border:2px solid #0d2a4a;
+ background:#0b1a2b;
+ padding:10px;
+}
+
+.contact-text{
+ text-align:left;
+ flex:1;
+}
+
+.contact-text h2{
+ font-family:Orbitron;
+ margin-bottom:8px;
+}
+
+.contact-text p{
+ color:#ccc;
+ margin:5px 0;
+ line-height:1.6;
+ font-size:16px;
+}
+
+/* LINKS */
+.contact-text a{
+ color:#4da6ff;
+ text-decoration:none;
+ font-weight:bold;
+}
+
+.contact-text a:hover{
+ color:red;
+}
+
+.back{
+ display:inline-block;
+ margin-top:20px;
+ text-decoration:none;
+ padding:10px 15px;
+ border:2px solid red;
+ border-radius:8px;
+ color:white;
+ font-family:Orbitron;
+}
+
+.back:hover{
+ background:red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Contact Me</h1>
+
+<!-- EMAIL -->
+<div class="contact-card">
+<img src="gmail.jpg">
+<div class="contact-text">
+<h2>Email</h2>
+<p>Best for formal communication and school-related concerns.</p>
+<p><b>evan.dizon30@email.com</b></p>
+</div>
+</div>
+
+<!-- GITHUB -->
+<div class="contact-card reverse">
+<img src="git.jpg">
+<div class="contact-text">
+<h2>GitHub</h2>
+<p>Check out my projects and coding progress here:</p>
+<p>
+<a href="https://github.com/surge-cmd" target="_blank">
+github.com/surge-cmd
+</a>
+</p>
+</div>
+</div>
+
+<!-- FACEBOOK -->
+<div class="contact-card">
+<img src="facebook.jpg">
+<div class="contact-text">
+<h2>Facebook</h2>
+<p>Connect with me here:</p>
+<p>
+<a href="https://web.facebook.com/SurgeyPurgey" target="_blank">
+Evan Daniel Dizon
+</a>
+</p>
+</div>
+</div>
+
+<a class="back" href="index.html">Back</a>
+
+</div>
+
+</body>
+</html>

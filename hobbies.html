@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hobbies</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+ background:#0b1a2b;
+ color:white;
+ font-family:Roboto;
+ margin:0;
+ text-align:center;
+}
+
+.container{
+ width:70%;
+ margin:40px auto;
+ background:#111;
+ padding:25px;
+ border-radius:12px;
+ border:2px solid #0d2a4a;
+}
+
+h1{
+ font-family:Orbitron;
+}
+
+/* MAIN CARD */
+.hobby-card{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ background:#151515;
+ border:2px solid #0d2a4a;
+ border-left:4px solid red;
+ border-radius:12px;
+ padding:20px;
+ margin:20px auto;
+ max-width:800px;
+ gap:20px;
+}
+
+/* alternating layout */
+.hobby-card.reverse{
+ flex-direction:row-reverse;
+}
+
+/* image */
+.hobby-card img{
+ width:220px;
+ border-radius:10px;
+ border:2px solid #0d2a4a;
+}
+
+/* text */
+.hobby-text{
+ text-align:left;
+ flex:1;
+}
+
+.hobby-text h2{
+ font-family:Orbitron;
+ margin-bottom:10px;
+ color:white;
+}
+
+.hobby-text p{
+ color:#ccc;
+ line-height:1.6;
+ font-size:16px;
+}
+
+/* back button */
+a{
+ display:inline-block;
+ margin-top:20px;
+ text-decoration:none;
+ padding:10px 15px;
+ border:2px solid red;
+ border-radius:8px;
+ color:white;
+ font-family:Orbitron;
+}
+
+a:hover{
+ background:red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>My Hobbies</h1>
+
+<!-- BADMINTON -->
+<div class="hobby-card">
+<img src="sport.jpg">
+<div class="hobby-text">
+<h2>Badminton</h2>
+<p>
+A competitive sport that shaped my discipline, focus, and reflexes.
+It taught me how to stay calm under pressure and think strategically in every match.
+</p>
+</div>
+</div>
+
+<!-- CYCLING -->
+<div class="hobby-card reverse">
+<img src="bike.jpg">
+<div class="hobby-text">
+<h2>Cycling</h2>
+<p>
+Cycling helps me stay active and clears my mind. It’s my way of resetting mentally while staying physically fit.
+</p>
+</div>
+</div>
+
+<!-- MUSIC -->
+<div class="hobby-card">
+<img src="music.jpg">
+<div class="hobby-text">
+<h2>Music</h2>
+<p>
+Music helps me focus, relax, and stay in the zone whether I’m studying, coding, or just resting.
+</p>
+</div>
+</div>
+
+<!-- GAMING -->
+<div class="hobby-card reverse">
+<img src="game.jpg">
+<div class="hobby-text">
+<h2>Gaming</h2>
+<p>
+Gaming improves my reaction time, decision-making, and strategy. It also helps me unwind after a long day.
+</p>
+</div>
+</div>
+
+<a href="index.html">Back</a>
+
+</div>
+
+</body>
+</html>
